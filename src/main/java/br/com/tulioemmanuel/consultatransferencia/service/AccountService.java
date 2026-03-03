@@ -34,7 +34,7 @@ public class AccountService {
         return acc;
     }
 
-    private Account getAccountById(UUID id) {
+    protected Account getAccountById(UUID id) {
         return Account.createGenericAccount(id);
     }
 
