@@ -1,6 +1,6 @@
 # Aplicação
 
-# Primeiro Momento
+## Primeiro Momento
 - Eu fiz a aplicação em um primeiro momento da maneira mais simples que eu conheço bem direto para já realizar os testes e alcançar as expectativas do teste
 - Padrões de Código como Facade ( para acesso a banco de dados ), Strategy e Adataper não foram explorados nesse primeiro momento cujo objetivo era de fato fazer a coisa funcionar como deveria
 - A requisição chega e passa por uma série de validações
@@ -9,13 +9,13 @@
 - Exceções especializadas para erros especificos
 - É valido notar e foi feito deliberadamente que, todo o código no primeiro momento foi feito de forma totalmente manual intencionalmente a mérito de entendimento integral do problema a ser resolvido
 
-# Segundo momento
+## Segundo momento
 - A partir do segundo commit, comecei a fazer o uso de um assistente de IA para geração de código ( Cursor )
 - O objetivo é demonstrar como utilizo na prática ferramentas dessa natureza no meu dia a dia
 - Com o Cursor eu gerei os testes unitarios somente do que compete à camada de negócio visto que tudo envolta serve de apoio e não teria um valor essêncial ao problema em mãos
 - Os testes revolvem a casos que não sejam do "caminho feliz", pois na primeira implementação, forcei o código a tomar tal caminho
 
-# Terceiro momento
+## Terceiro momento
 - Com a aplicação funcional e atendendo aos requisitos, teste unitários básicos implementados, solicitei ao Cursor para a migração da mesma aplicação para um padrão de estrutura de projetos que seja "Clean Architecture"
 - Eu não utilizei padrões de projeto no primeiro momento pois já estava ciente que essa arquitetura necessáriamente se utiliza de alguns (Proxy, Adapter, o Spring usa muitos Decorator e Singletons )
 - Feita a migração a bateria de testes no Postman foi refeita e a aplicação se comportou do mesma maneira
@@ -37,6 +37,6 @@
 
 ---
 
-## Diagrama de arquitetura
+# Diagrama de arquitetura
 
 ![Diagrama de arquitetura](architecture.PNG)
