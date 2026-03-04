@@ -1,0 +1,14 @@
+# Copy to terraform.tfvars and fill in. Do not commit terraform.tfvars.
+
+app_name     = "consultatransferencia"
+environment  = "dev"
+aws_region   = "us-east-1"
+
+availability_zones = ["us-east-1a", "us-east-1b"]
+
+# RDS (required)
+rds_username = "admin"
+rds_password = "CHANGE_ME_STRONG_PASSWORD"
+
+# Optional: SNS email for notifications
+# sns_notification_email = "you@example.com"

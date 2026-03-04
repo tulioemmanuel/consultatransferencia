@@ -1,7 +1,6 @@
 package br.com.tulioemmanuel.consultatransferencia.application.service;
 
 import java.math.BigDecimal;
-import java.util.UUID;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
@@ -39,9 +38,9 @@ public class TransferMoneyService implements TransferMoneyUseCase {
     }
 
     @Override
-    public TransferResult transfer(UUID fromAccountId, UUID toAccountId, BigDecimal value) {
-        Account fromAccount = loadAccountPort.loadById(fromAccountId);
-        Account toAccount = loadAccountPort.loadById(toAccountId);
+    public TransferResult transfer(String fromAccountHolderName, String toAccountHolderName, BigDecimal value) {
+        Account fromAccount = loadAccountPort.loadByCustomerName(fromAccountHolderName);
+        Account toAccount = loadAccountPort.loadByCustomerName(toAccountHolderName);
 
         validateTransfer(fromAccount, toAccount);
 

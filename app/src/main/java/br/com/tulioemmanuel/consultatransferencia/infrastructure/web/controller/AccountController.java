@@ -35,8 +35,8 @@ public class AccountController {
     @PostMapping("/transfer")
     public ResponseEntity<ApiResponseDto> transfer(@RequestBody TransferRequestDto request) {
         TransferResult result = transferMoneyUseCase.transfer(
-                request.getFromAccountId(),
-                request.getToAccountId(),
+                request.getFromAccountHolderName(),
+                request.getToAccountHolderName(),
                 request.getValue()
         );
         return ResponseEntity.ok(new ApiResponseDto(result.getStatus(), result.getMessage()));
